@@ -72,8 +72,10 @@ function ProjectCard({ project, onSelect, isFeatured = false }: ProjectCardProps
             className="object-cover transition-transform duration-300 group-hover:scale-[1.04] group-hover:brightness-90"
           />
         ) : (
-          <div className="flex h-full items-end bg-gradient-to-br from-[#111e38] to-[#060d1c] p-3">
-            <p className="font-mono text-[10px] text-slate-800">{'// no cover'}</p>
+          // ponytail: default cover = faint MW logo watermark, reuses favicon.svg
+          <div className="flex h-full items-center justify-center bg-gradient-to-br from-[#111e38] to-[#060d1c]">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/favicon.svg" alt="" aria-hidden className="w-1/4 opacity-[0.08] transition-opacity duration-300 group-hover:opacity-[0.14]" />
           </div>
         )}
         <div className="absolute right-3 top-3">
