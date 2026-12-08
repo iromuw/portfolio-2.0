@@ -2,37 +2,37 @@ import type { RawFileNode, RawSnippet } from '@/sections/about/types'
 
 const FRONTEND_SNIPPET: RawSnippet = {
   username: 'iromuw',
-  createdAt: '25/03/2026',
+  createdAt: '08/12/2026',
   stars: 0,
   lang: 'typescript',
   code: `// Frontend
 const frontend = {
-  stack: ["React", "Next.js", "Vue", "TypeScript"],
-  ui: ["Responsive design", "Reusable components"],
+  stack: ["React", "Next.js", "TypeScript", "React Native", "Vue"],
+  ui: ["Component architecture", "Responsive design", "WCAG"],
 };`,
 }
 
 const BACKEND_SNIPPET: RawSnippet = {
   username: 'iromuw',
-  createdAt: '25/03/2026',
+  createdAt: '08/12/2026',
   stars: 0,
   lang: 'typescript',
-  code: `// Backend
+  code: `// Backend & Data
 const backend = {
-  stack: ["Node.js", "FastAPI", "PHP"],
-  focus: ["API integration", "Server-side logic"],
+  stack: ["Node.js", "FastAPI", "PostgreSQL", "Prisma"],
+  ai: ["Anthropic API", "Structured output"],
 };`,
 }
 
-const DATA_SNIPPET: RawSnippet = {
+const DEVOPS_SNIPPET: RawSnippet = {
   username: 'iromuw',
-  createdAt: '25/03/2026',
+  createdAt: '08/12/2026',
   stars: 0,
   lang: 'typescript',
-  code: `// Data
-const data = {
-  stack: ["Python", "NumPy", "Pandas"],
-  focus: ["Data analysis", "ML basics"],
+  code: `// DevOps
+const devops = {
+  stack: ["Docker", "GitHub Actions", "GitLab CI/CD"],
+  infra: ["Ubuntu", "systemd", "Vercel", "Cloudflare Workers"],
 };`,
 }
 
@@ -42,40 +42,56 @@ export const skills: RawFileNode = {
   lang: 'md',
   content: `# Skills
 
-I approach frontend development with a strong design background, focusing on creating intuitive and visually clear user experiences.
+I approach engineering with a strong design background, focusing on interfaces that are both functional and easy to understand.
 
-I care about both how things look and how they work, aiming to build interfaces that are not only functional, but also easy to understand and pleasant to use.
+My experience spans frontend development, full-stack products, deployment, and most recently embedded QA.
 
-My technical experience spans frontend development, backend integration, and data processing.
+## Languages
+- TypeScript
+- JavaScript
+- HTML / CSS
+- Python
+- PHP
 
 ## Frontend
 - React
+- Next.js
 - React Native
 - Vue.js
-- Next.js
-- TypeScript
-
-## Backend
-- PHP
-- Node.js
-- FastAPI
-
-## Data
-- Python
-- NumPy
-- Pandas
-
-## Styling & UI
 - Tailwind CSS
-- Vuetify
-- Bootstrap
 - Sass
-- Figma
-- Adobe XD
+- Vuetify
+- Component architecture, state management, responsive design, accessibility (WCAG)
 
-## Tools
+## Backend & Data
+- Node.js
+- REST APIs
+- FastAPI
+- PostgreSQL
+- MySQL
+- Prisma
+- LLM integration (Anthropic API)
+
+## DevOps
+- Docker
+- GitHub Actions
+- GitLab CI/CD
+- Linux server administration (Ubuntu, systemd, SSH hardening)
+
+## Testing
+- Jest
+- React Native Testing Library
+- Functional QA
+- Jira
+
+## Design & Tools
+- Figma
 - Git
 - Postman
-- GitLab CI/CD`,
-  snippets: [FRONTEND_SNIPPET, BACKEND_SNIPPET, DATA_SNIPPET],
+- Agile / Scrum
+
+## Also familiar with
+- Embedded (foundational): C on ESP32 / STM32, BLE
+- Kubernetes (introductory)`,
+  snippets: [FRONTEND_SNIPPET, BACKEND_SNIPPET, DEVOPS_SNIPPET],
 }

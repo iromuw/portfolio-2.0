@@ -9,7 +9,6 @@ import { skills } from './professional/skills'
 // Shared contact info
 const contacts: ContactData = {
   email: 'mori.moyun.wu@gmail.com',
-  phone: '+61 452 509 151',
 }
 
 export const rawAboutData: RawAboutData = {

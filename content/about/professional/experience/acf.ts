@@ -2,13 +2,13 @@ import type { RawFileNode, RawSnippet } from '@/sections/about/types'
 
 const ACF_SNIPPET: RawSnippet = {
   username: 'iromuw',
-  createdAt: '25/03/2026',
+  createdAt: '08/12/2026',
   stars: 0,
   lang: 'typescript',
   code: `// Experience Highlight
 const acf = {
   role: "UI/UX Designer (Volunteer)",
-  focus: ["UX", "Design system"],
+  focus: ["Design system", "Accessibility"],
   highlight: "Bridged design & frontend",
 };`,
 }
@@ -22,14 +22,12 @@ export const acf: RawFileNode = {
 ## Australia Career Forum
 *Oct 2022 – Aug 2023*
 
-Improved user experience for a career development platform by bridging design thinking with practical frontend implementation.
+Designed the member portal for a non-profit community supporting Taiwanese professionals in Australia.
 
 ## Key Contributions
 
-- Designed and prototyped responsive interfaces with a strong focus on usability and accessibility.
+- Built a **Figma component library** to unify visual language across platform surfaces, reducing design-to-dev handoff friction.
 
-- Worked closely with frontend engineers to translate design concepts into technically feasible solutions.
-
-- Created structured design documentation to support smooth handoff and efficient project delivery.`,
+- Designed interaction patterns in direct collaboration with frontend developers, applying accessibility considerations including colour contrast, focus states, and touch target sizing.`,
   snippets: [ACF_SNIPPET],
 }

@@ -2,17 +2,17 @@ import type { RawFileNode, RawSnippet } from '@/sections/about/types'
 
 const TPI_SNIPPET: RawSnippet = {
   username: 'iromuw',
-  createdAt: '25/03/2026',
+  createdAt: '08/12/2026',
   stars: 0,
   lang: 'typescript',
   code: `// Experience Highlight
 const tpi = {
   role: "Frontend Engineer",
-  stack: ["Vue", "TypeScript"],
-  domain: ["Fintech", "Healthcare"],
+  stack: ["Vue", "TypeScript", "GitLab CI/CD"],
+  domain: ["Healthcare", "Government"],
   highlights: [
-    "Reusable UI systems",
-    "State management",
+    "Sole frontend on a hospital system",
+    "Shared component library",
     "REST API integration",
   ],
 };`,
@@ -27,16 +27,14 @@ export const tpi: RawFileNode = {
 ## TPI Software
 *Jan 2020 – Jun 2022*
 
-Worked on large-scale enterprise systems in fintech and healthcare, focusing on building scalable and maintainable frontend applications.
+Built and maintained production web applications for healthcare and government clients in Taiwan.
 
 ## Key Contributions
 
-- Built reusable UI components using **Vue.js** and **TypeScript**, improving consistency and development efficiency across projects.
+- As the **sole frontend engineer** on a hospital appointment registration system at one of Taipei's largest public hospitals, configured and maintained the **GitLab CI/CD** deployment pipeline, troubleshooting build and release issues in a live production environment.
 
-- Implemented complex state management and business logic to support high-volume workflows and accurate data rendering.
+- Built the public-facing **NEAR** archival platform for a government client, implementing and integrating REST APIs and third-party services (Google Maps API, Google reCAPTCHA) with multi-language (i18n) support.
 
-- Integrated REST APIs to enable reliable data flow between frontend and backend services.
-
-- Collaborated in Agile teams, participating in sprint planning, code reviews, and CI/CD workflows using **GitLab**.`,
+- Maintained a **shared component library** for consistent UI delivery, working daily with backend engineers and project managers in an Agile environment.`,
   snippets: [TPI_SNIPPET],
 }
