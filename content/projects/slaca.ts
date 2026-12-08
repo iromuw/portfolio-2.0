@@ -16,10 +16,13 @@ export const slaca: Project = {
   image: '/projects/slaca/cover.png',
   links: {
     caseStudy: '/projects/slaca',
+    github: 'https://github.com/iromuw/slaca_frontend',
   },
   featured: false,
   contributions: [
-    'Led all front-end development using Expo and React Native, owning the full component architecture.',
+    'Led frontend development in a 5-member Agile team, independently delivering ~80% of all frontend features end to end.',
+    'Defined the visual and interaction language from scratch and shipped it directly into React Native with no design handoff.',
+    'Implemented dynamic UI behaviours including nested comment threads and state-based rendering.',
     'Designed and built the AI chatbot interface with streaming responses integrated via FastAPI.',
     'Implemented a personalised content feed driven by user preference signals and RAG retrieval.',
     'Built location-based campus utilities including an interactive map and proximity alerts.',
